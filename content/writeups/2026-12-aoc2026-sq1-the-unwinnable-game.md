@@ -1,13 +1,13 @@
 ---
 draft: true
-title: "SQ1: The Unwinnable Game"
-ctf: ""
+title: 'SQ1: The Unwinnable Game'
+ctf: ''
 platform: TryHackMe
 date: 2026-12-06
-image: /img/writeups/yetiransomportal.png
-description: ""
-ctf_link: ""
-difficulty: ""
+image: https://cdn-images.tryhackme.com/room-icons/6093e17fa004d20049b6933e-1796019603930
+description: ''
+ctf_link: ''
+difficulty: ''
 ---
 
 This is a writeup for the first side quest challenge of the tryhackme advent of cyber 2026!
