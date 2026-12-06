@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: The Unwinnable Game
 ctf: TryHackMe Advent Of Cyber Side Quest 1
 platform: TryHackMe
