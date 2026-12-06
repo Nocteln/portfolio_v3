@@ -1,13 +1,13 @@
 ---
 draft: true
-title: 'SQ1: The Unwinnable Game'
-ctf: ''
+title: The Unwinnable Game
+ctf: TryHackMe Advent Of Cyber Side Quest 1
 platform: TryHackMe
 date: 2026-12-06
 image: https://cdn-images.tryhackme.com/room-icons/6093e17fa004d20049b6933e-1796019603930
-description: ''
-ctf_link: ''
-difficulty: ''
+description: The first sidequest of the thm aoc 2026
+ctf_link: https://tryhackme.com/room/sq1-the-unwinnable-game-se4d
+difficulty: easy
 ---
 
 This is a writeup for the first side quest challenge of the tryhackme advent of cyber 2026!
